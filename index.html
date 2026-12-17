@@ -104,7 +104,7 @@ button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 // Leave it empty and scores stay on each phone only.
 const DB_URL="https://soyel-quiz-default-rtdb.firebaseio.com";
 
-cons online=()=>DB_URL.trim().length>0;
+const online=()=>DB_URL.trim().length>0;
 const base=()=>DB_URL.trim().replace(/\/+$/,"");
 // First answer in each row is the correct one; options are shuffled on screen.
 const Q=[
